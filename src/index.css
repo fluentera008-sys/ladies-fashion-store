@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-cream-100 text-cream-50 font-sans antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+    letter-spacing: 0.01em;
+  }
+  input, select, textarea {
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cream-50 px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-neutral-900 transition-all duration-300 hover:bg-amber-600 hover:text-white hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream-50/40 px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-cream-50 transition-all duration-300 hover:border-cream-50 hover:bg-cream-50 hover:text-neutral-900 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-amber-600 px-8 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-white transition-all duration-300 hover:bg-amber-500 hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .input-field {
+    @apply w-full rounded-lg border border-neutral-700 bg-cream-300 px-4 py-3 text-sm text-cream-50 placeholder-neutral-500 outline-none transition-colors focus:border-amber-600 focus:ring-2 focus:ring-amber-600/20 disabled:bg-neutral-800 disabled:text-neutral-500;
+  }
+  .label-text {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-wider text-neutral-400;
+  }
+  .section-title {
+    @apply font-serif text-3xl md:text-4xl text-cream-50;
+  }
+  .section-eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.35em] text-amber-500;
+  }
+  .card {
+    @apply rounded-xl border border-neutral-800 bg-cream-200 shadow-sm;
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+::selection {
+  background: rgba(201, 162, 39, 0.35);
+  color: #F5EFE6;
+}
